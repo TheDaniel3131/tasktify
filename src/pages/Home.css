@@ -1,0 +1,68 @@
+/* Header Styling - REWORKED */
+.header-toolbar {
+  --background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --color: #ffffff;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+  --min-height: 120px;
+}
+
+.header-content {
+  padding: 0 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header-title {
+  color: #ffffff !important;
+  font: "Poppins", sans-serif;
+  font-size: 68px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.active-count-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 16px;
+  border-radius: 20px;
+  width: fit-content;
+  backdrop-filter: blur(10px);
+}
+
+.count-icon {
+  font-size: 22px;
+  color: #d7d3fbff !important;
+}
+
+.count-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff !important;
+  margin: 0;
+}
+
+.task-input {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+/* Input Card */
+.input-card {
+  margin: 30px 16px;
+  border-radius: 20px;
+}
+
+.input-card-content {
+  padding: 25px 24px 28px;
+}
+
+.add-btn {
+  color: #fff;
+  border-radius: 25px;
+}
